@@ -1,43 +1,114 @@
 export const recommendations = {
-	intj: ['Data Scientist', 'Software Architect', 'Backend Developer', 'AI/ML Engineer'],
-	intp: ['Software Engineer', 'Data Analyst', 'Backend Developer', 'Machine Learning Engineer'],
-	entj: ['IT Project Manager', 'Product Manager', 'Business Analyst', 'IT Consultant'],
-	entp: ['Full Stack Developer', 'Product Manager', 'Startup Founder', 'IT Consultant'],
-	infj: ['UI/UX Designer', 'UX Researcher', 'Business Analyst', 'Technical Writer'],
-	infp: ['UI/UX Designer', 'Frontend Developer', 'Game Developer', 'Digital Content Creator'],
-	enfj: ['IT Project Manager', 'Scrum Master', 'Digital Marketing Specialist', 'IT Trainer'],
-	enfp: [
-		'Frontend Developer',
+	intj: [
+		'Software Architect',
+		'System Analyst',
+		'AI/ML Engineer',
+		'IT Strategist',
+		'Cybersecurity Architect'
+	],
+	intp: [
+		'AI Researcher',
+		'Algorithm Engineer',
+		'Data Scientist',
+		'Software Developer',
+		'Research and Development (R&D) Engineer'
+	],
+	entj: [
+		'IT Project Manager',
+		'IT Manager',
+		'Technical Product Manager',
+		'Enterprise Architect',
+		'Technology Consultant'
+	],
+	entp: [
+		'AI Innovation Engineer',
+		'Technology Consultant',
+		'Startup Technical Founder',
+		'Solutions Architect',
+		'Prototype Developer'
+	],
+	infj: [
+		'UX Researcher',
+		'Business/System Analyst',
+		'AI Ethics Specialist',
+		'IT Governance Analyst',
+		'Digital Transformation Consultant'
+	],
+	infp: [
 		'UI/UX Designer',
-		'Digital Marketing Specialist',
-		'Social Media Specialist'
+		'Creative Technologist',
+		'Educational Technology Developer',
+		'Accessibility Specialist',
+		'Game Narrative Designer'
+	],
+	enfj: [
+		'IT Trainer',
+		'Scrum Master',
+		'IT Business Analyst',
+		'Technology Adoption Consultant',
+		'Digital Learning Specialist'
+	],
+	enfp: [
+		'Creative Technologist',
+		'Digital Product Designer',
+		'Game Developer',
+		'Technology Evangelist',
+		'Digital Innovation Consultant'
 	],
 	istj: [
+		'Software QA Engineer',
 		'Database Administrator',
-		'QA Engineer',
-		'System Administrator',
-		'Cybersecurity Analyst'
+		'IT Auditor',
+		'Cybersecurity Analyst',
+		'IT Operations Engineer'
+	],
+	istp: [
+		'Backend Developer',
+		'Network Engineer',
+		'DevOps Engineer',
+		'Penetration Tester',
+		'Embedded Systems Engineer'
+	],
+	estj: [
+		'IT Operations Manager',
+		'IT Project Coordinator',
+		'IT Service Manager',
+		'IT Governance Specialist',
+		'Systems Implementation Consultant'
+	],
+	estp: [
+		'IT Support Engineer',
+		'Solutions Engineer',
+		'Network Troubleshooter',
+		'Technical Sales Engineer',
+		'Implementation Engineer'
 	],
 	isfj: [
-		'IT Support',
-		'System Administrator',
-		'Technical Writer',
-		'Data Entry & Management Specialist'
+		'Application Support Specialist',
+		'Software Tester',
+		'Technical Documentation Specialist',
+		'LMS Administrator',
+		'IT Service Desk Analyst'
 	],
-	estj: ['IT Manager', 'IT Operations Manager', 'System Administrator', 'IT Auditor'],
+	isfp: [
+		'UI Designer',
+		'Frontend Developer',
+		'Multimedia Developer',
+		'Game Artist/Technical Artist',
+		'Mobile App Designer'
+	],
 	esfj: [
-		'IT Support',
-		'Customer Success Specialist',
-		'Technical Account Manager',
-		'Business Analyst'
+		'IT Customer Success Specialist',
+		'Application Support Consultant',
+		'IT Trainer',
+		'Business Application Consultant',
+		'Technology Adoption Specialist'
 	],
-	istp: ['Network Engineer', 'DevOps Engineer', 'Penetration Tester', 'Hardware Technician'],
-	isfp: ['Web Developer', 'Mobile App Developer', 'Graphic Designer', 'Multimedia Designer'],
-	estp: ['IT Sales', 'IT Consultant', 'Network Engineer', 'Technical Support Engineer'],
 	esfp: [
-		'IT Support',
-		'Social Media Specialist',
-		'Digital Marketing Specialist',
-		'Customer Support Engineer'
+		'Multimedia Developer',
+		'Interactive Media Developer',
+		'Technology Evangelist',
+		'Technical Product Demonstrator',
+		'Digital Content Technologist'
 	]
 };
